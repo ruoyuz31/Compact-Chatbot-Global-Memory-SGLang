@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Model artifacts
+base_models/
+**/base_models/
+
+# Checkpoints
+outputs/
+checkpoints/
+**/checkpoints/
+
+# Datasets
+data/
+**/data/
+datasets/
+**/datasets/
